@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fdf8e8;
+  --color-gold-100: #f9ecc4;
+  --color-gold-200: #f3d98a;
+  --color-gold-300: #edc24f;
+  --color-gold-400: #d4a520;
+  --color-gold-500: #b8860b;
+  --color-gold-600: #9a6d0a;
+  --color-gold-700: #7c5409;
+  --color-gold-800: #5e3f07;
+  --color-gold-900: #402b05;
+
+  --color-jade-50: #e8f5e9;
+  --color-jade-100: #c8e6c9;
+  --color-jade-200: #a5d6a7;
+  --color-jade-300: #81c784;
+  --color-jade-400: #66bb6a;
+  --color-jade-500: #2e7d32;
+  --color-jade-600: #256b28;
+  --color-jade-700: #1c591e;
+  --color-jade-800: #134714;
+  --color-jade-900: #0a350a;
+
+  --color-spirit-50: #ede7f6;
+  --color-spirit-100: #d1c4e9;
+  --color-spirit-200: #b39ddb;
+  --color-spirit-300: #9575cd;
+  --color-spirit-400: #7e57c2;
+  --color-spirit-500: #5e35b1;
+  --color-spirit-600: #4e2c96;
+  --color-spirit-700: #3e237b;
+  --color-spirit-800: #2e1a60;
+  --color-spirit-900: #1e1145;
+
+  --color-dark-50: #f5f5f5;
+  --color-dark-100: #e0e0e0;
+  --color-dark-200: #bdbdbd;
+  --color-dark-300: #9e9e9e;
+  --color-dark-400: #757575;
+  --color-dark-500: #424242;
+  --color-dark-600: #303030;
+  --color-dark-700: #212121;
+  --color-dark-800: #1a1a1a;
+  --color-dark-900: #0d0d0d;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #e0e0e0;
+}
+
+.btn-primary {
+  background-color: #4e2c96;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+.btn-primary:hover {
+  background-color: #5e35b1;
+}
+
+.btn-gold {
+  background-color: #9a6d0a;
+  color: #0d0d0d;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  font-weight: 700;
+}
+.btn-gold:hover {
+  background-color: #b8860b;
+}
+
+.card {
+  background-color: #1a1a1a;
+  border: 1px solid #303030;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: all 0.2s;
+}
+
+.card-hover {
+  background-color: #1a1a1a;
+  border: 1px solid #303030;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: all 0.2s;
+}
+.card-hover:hover {
+  border-color: #5e35b1;
+  box-shadow: 0 10px 15px -3px rgba(94, 53, 177, 0.1);
+}
+
+.input-field {
+  background-color: #212121;
+  border: 1px solid #424242;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem 0.5rem 3rem;
+  color: #e0e0e0;
+  transition: border-color 0.2s;
+  outline: none;
+}
+.input-field::placeholder {
+  color: #757575;
+}
+.input-field:focus {
+  border-color: #5e35b1;
+}
+
+.glow-text {
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  background-image: linear-gradient(to right, #edc24f, #b8860b);
+}
+
+.spirit-text {
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  background-image: linear-gradient(to right, #9575cd, #5e35b1);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #424242;
+  border-radius: 3px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #5e35b1;
+}
